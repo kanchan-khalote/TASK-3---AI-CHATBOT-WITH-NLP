@@ -5,8 +5,8 @@ WORKDIR /app
 COPY requirement.txt .
 RUN pip install --no-cache-dir -r requirement.txt
 
-COPY chatbot.py .
+COPY task3.py .
 
 ENV PYTHONUNBUFFERED=1
 
-CMD ["python", "chatbot.PY"]
+CMD ["python", "task3.py"]
